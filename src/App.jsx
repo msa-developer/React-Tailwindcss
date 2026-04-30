@@ -1,5 +1,11 @@
+import Navbar from "./components/Navbar";
+
 const App = () => {
-  return <div>App</div>;
+  return (
+    <main className="min-h-screen">
+      <Navbar />
+    </main>
+  );
 };
 
 export default App;
